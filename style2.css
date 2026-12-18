@@ -1,0 +1,22 @@
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: rgb(78, 235, 235);
+color: hsl(203, 56%, 50%);
+}
+
+.menu { display: flex; gap: 24px; }
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 32px;
+}
+
+.product-card {
+  border: 1px solid #74b6c7;
+  border-radius: 8px;
+  background-color: rgb(177, 135, 245);
+}
