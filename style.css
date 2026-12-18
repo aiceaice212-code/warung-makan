@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #ea9cfa;
+  color: #3B2417;
+  line-height: 1.6;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+p { color: #333; }
+* { margin: 0; padding: 0; }
+/* Selector class: dipakai berulang pada elemen tertentu
+.btn pesan {
+  background-color: #6F4E37;
+  color: #FFFFFF;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Selector id: unik, hanya satu elemen di halaman */
+#header-utama {
+  background-color: #70d8f1;
+  padding: 20px 0;
+}
+.kartu-produk {
+  width: 250px;
+  padding; 16px;
+  margin: 12px
+  border: 1px solid #D8C3A5;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+}
+.card {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}

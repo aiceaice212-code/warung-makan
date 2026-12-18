@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang Pesanan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ONE IN A MILLION CHICKEN</h1>
+    <p>Keranjang Pesanan</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="produk.html">Produk</a>
+    <a href="keranjang.html">Keranjang</a>
+</nav>
+
+<main class="container">
+    <h2>Keranjang Belanja</h2>
+
+    <div id="daftarKeranjang">
+        Keranjang masih kosong.
+    </div>
+
+    <label for="ongkir">Biaya Ongkir:</label>
+    <input type="number" id="ongkir" value="5000" min="0">
+
+    <button onclick="cetakStruk()">
+        Cetak Struk
+    </button>
+
+    <div id="hasilStruk" class="struk"></div>
+</main>
+
+<footer>
+    <p>&copy; 2026 One In A Million Chicken</p>
+</footer>
+
+<script src="js/pesanan-one-in-a-million-chicken.js"></script>
+</body>
+</html>
